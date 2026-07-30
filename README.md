@@ -18,3 +18,13 @@ $ conda create -n my_app11 python =3
 ```bash
 $ conda activate my_app11
 ```
+### setup the enviroment variables
+
+```bash
+$ copy .env.example .env
+```
+
+## Run the FastAPI server
+```bash
+$ uvicoren main:app --reload 
+```
